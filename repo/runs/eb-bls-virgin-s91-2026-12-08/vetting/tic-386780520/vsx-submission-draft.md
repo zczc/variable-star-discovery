@@ -19,12 +19,11 @@
   - `ALLWISE J135527.29-150416.4`
   - `ATO J208.8636-15.0712` *(ATLAS Heinze et al. 2018, Class = "dubious")*
 - **Variability Type**: `EA` *(detached circular eclipsing binary; flat-bottomed primary eclipse + shallow secondary eclipse at phase 0.50; minor ~3-4 mmag out-of-eclipse modulation consistent with spotted/ellipsoidal variation)*
-- **Magnitude Range & Passband**:
-  - Max: `11.87` (TESS `T` band, anchored to TIC v8.2 `Tmag = 11.868`; Gaia `G = 12.368`, UCAC4/APASS `V = 12.583`)
-  - Min I: `11.92` (`T` band; primary eclipse depth `0.047 mag` in QLP SAP_FLUX, `0.050 mag` in raw sky-subtracted center TESS pixel)
-  - Min II: `11.871` (`T` band; secondary eclipse depth `0.0031 +/- 0.0002 mag`, SNR = `12.9`, at phase `0.50`)
-  - Passband: `TESS`
-- **Epoch (Primary Minimum, BJD_TDB)**: `2460791.38955` (`+/- 0.00022 d`; equivalently `BTJD 3791.38955`)
+- **Magnitude Range & Passband (VSX Sec. IV.c format, matching `Barlad V105` / `TIC 188835620`)**:
+  - Max (catalog): `12.583` `V` (UCAC4 / APASS; also Gaia `G = 12.368`, TIC `Tmag = 11.868`)
+  - Amplitude (in parentheses): `(0.047)` `TESS` (QLP SAP primary eclipse depth; `0.050 mag` in raw sky-subtracted center TESS pixel; secondary eclipse `0.0031 +/- 0.0002 mag` at phase `0.50`, noted in Remarks — do NOT add TESS amplitude directly to catalog `V` or `Tmag` to invent a calibrated Min!)
+  - Combined VSX display: `12.58 V (0.047) TESS`
+- **Epoch (Primary Minimum, HJD_UTC)**: `2460791.38871` (`+/- 0.00022 d`; converted via `astropy.time` from `BJD_TDB = 2460791.38955`, Δ = −72.64 s)
 - **Period**: `2.188919` days (`+/- 0.000052 d`)
 - **Eclipse Duration (`D`)**: `5.5%` of period (`T14 = 2.88 hr`, flat-bottom `T23 = 1.68 hr`)
 - **Spectral Type / Stellar Parameters (TIC v8.2 / Gaia DR3)**: `Teff = 5828 K`, `R = 1.15 R_sun`, `d ~ 417-507 pc`, `BP-RP = 0.787` (solar-type G star primary; flat-bottomed ~4.5% eclipse with shallow 0.3% secondary indicates a small, cool low-mass stellar/M-dwarf companion)
